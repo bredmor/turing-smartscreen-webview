@@ -1,0 +1,12 @@
+[package]
+name = "tss-device"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+image.workspace = true
+serialport.workspace = true
+tss-core = { path = "../tss-core" }
+

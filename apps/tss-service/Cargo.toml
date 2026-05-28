@@ -1,0 +1,20 @@
+[package]
+name = "tss-service"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+crossbeam-channel.workspace = true
+dirs.workspace = true
+fs2.workspace = true
+tao.workspace = true
+tray-icon.workspace = true
+tss-core = { path = "../../crates/tss-core" }
+tss-device = { path = "../../crates/tss-device" }
+tss-render = { path = "../../crates/tss-render" }
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.52"
+
