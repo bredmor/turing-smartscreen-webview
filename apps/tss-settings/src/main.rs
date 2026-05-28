@@ -97,7 +97,7 @@ impl eframe::App for SettingsApp {
                 ui.label("Page load delay (ms)");
                 ui.add(egui::DragValue::new(&mut self.config.render.page_load_delay_ms).range(250..=30_000));
             });
-            ui.label("Chromium executab;le path (optional)");
+            ui.label("Chromium executable path (optional)");
             ui.text_edit_singleline(&mut self.browser_path_input);
 
             ui.separator();

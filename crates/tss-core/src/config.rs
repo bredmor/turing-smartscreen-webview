@@ -185,13 +185,13 @@ mod tests {
     #[test]
     fn local_file_absolute_existing_path() {
         let path = std::env::temp_dir().join("tss_test_resolved_url.html");
-        std::fs::write(&path, b"").unwrap();
+        fs::write(&path, b"").unwrap();
 
         let url = file_source(&path.to_string_lossy()).resolved_url().unwrap();
         assert_eq!(url.scheme(), "file");
         assert!(url.path().ends_with("tss_test_resolved_url.html"));
 
-        std::fs::remove_file(&path).ok();
+        fs::remove_file(&path).ok();
     }
 
     #[test]
